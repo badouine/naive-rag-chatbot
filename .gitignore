@@ -1,0 +1,46 @@
+# Virtual environment
+venv/
+env/
+
+# Environment variables
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Temporary files
+temp.*
+*.tmp
+
+# Streamlit
+.streamlit/
+
+# Test files (not needed for production)
+test_*.py
+
+# Log files
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentation generated files (keep only source .md)
+RESUME_PROJET_RAG.html
+RESUME_PROJET_RAG.txt
+
+# Test content files
+test_content.txt
+test_document.txt
+test_document2.txt
